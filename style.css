@@ -1,0 +1,287 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:borde-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+
+nav a {
+    text-decoration: none;
+    color: blue;
+    font-variant: bold;
+
+}
+nav a:hover{
+    color: red;
+}
+ body{
+    font-family: arial, sans-serif;
+    background-color:#f4f7fc;
+    color: #222;
+ }
+
+ header{
+    background: color #073b80;
+    color: white;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+
+ }
+ header nav{
+    display: flex;
+    gap: 25px;
+ }
+ nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+ }
+ 
+ .home{
+    padding: 80px 20px;
+    background-color: #faf7fc;
+    
+ }
+ .home-content {
+display: flex;
+align-items: center;
+justify-content: space-between;
+max-width: 1100px;
+margin: auto;
+gap: 40px;
+
+ }
+ .home-text {
+    max-width: 550px;
+
+ }
+ 
+ .home-text h1 {
+font-size: 35px;
+color: #243b64;
+margin-bottom: 15px ;
+ }
+ 
+ .home-text h2 {
+
+    color: blue;
+    margin-bottom: 15px;
+ }
+.home-text p{
+    font-size: 17px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+.profile img {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid blue;
+}
+
+ .btn{
+    background-color: blue;
+    color: white;
+    padding: 12px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+  
+ }
+
+ @media (max-width: 768px) {
+    .home-content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .profile img {
+        width: 200px;
+        height: 200px;
+    }
+ }
+
+ .section{
+    padding: 50px 20px;
+    text-align: center;
+ }
+
+ .section h2{
+    color: #073b80;
+    margin-bottom: 30px;
+ }
+
+
+/* SKILLS */
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skill {
+    background: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #0002;
+}
+
+/* PROJECTS */
+
+.project-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    transform: ;
+}
+
+.project {
+    background: white;
+    width: 250px;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #0002;
+}
+
+.project h3 {
+    color: #073b80;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #073b80;
+}
+.social-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 20px;
+    
+}
+.app{
+    text-decoration: none;
+    text-align: center;
+    color: white;
+}
+.app li{
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 55px;
+    border-radius: 25px;
+    margin-bottom: 10px;
+    
+
+}
+.app span{
+    display: block;
+    font-size: xx-large;
+    margin: 15px 0;
+    padding: 5px;
+    color:  #073b80;;
+}
+.youtube li{
+    background-color:  #ff0000;
+
+}
+.tiktok li{
+    background: #111111;
+
+}
+.facebook li{
+    background:  #1877f2;
+
+}
+.instagram li{
+    background: linear-gradient(45deg, #ffcc00, #ff0069,#833ab4);
+}
+.whatsapp li{
+    background: #25d366;
+}
+.app:hover li{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+
+
+
+.CONTACT-box{
+    background-color: blue;
+    max-width: 450px;
+    margin: 50px;
+    padding: 12px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px (0,0,0,0.1.5);
+    text-align: center;
+ }
+ .CONTACT-box input,
+.CONTACT-box textarea{
+    width: 100%;
+    padding: 12px;
+    margin-top: 50px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+.CONTACT-box{
+    width: 100%;
+    padding: 10px;
+    background-color: lightblue;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+
+footer {
+    background: #073b80;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .intro h1 {
+        font-size: 25px;
+    }
+
+    .social-container {
+        gap: 20px;
+    }
+
+    .app i {
+        width: 75px;
+        height: 75px;
+        font-size: 38px;
+    }
+
+}
